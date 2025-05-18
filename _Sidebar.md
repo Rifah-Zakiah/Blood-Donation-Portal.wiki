@@ -1,2 +1,2 @@
 ## 1. SRS
-[![image](https://github.com/user-attachments/assets/0e58e08e-5767-4846-bb24-0433b1c350b5)](https://github.com/Rifah-Zakiah/Blood-Donation-Portal/blob/main/Blood_Donation_Portal_srs.pdf)
+[![image](https://github.com/user-attachments/assets/0e58e08e-5767-4846-bb24-0433b1c350b5)](https://github.com/Rifah-Zakiah/Blood-Donation-Portal/blob/main/resources/Blood_Donation_Portal_srs.pdf)
